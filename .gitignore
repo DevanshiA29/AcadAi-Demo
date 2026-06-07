@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+AcadAI_FAISS_STORE/
+AcadAI_EVAL_RESULTS/
+*.log
